@@ -1,0 +1,12 @@
+# Build artifacts
+code
+*.o
+*.obj
+*.out
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Misc
+.DS_Store
